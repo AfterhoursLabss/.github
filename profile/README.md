@@ -7,10 +7,11 @@ An indie studio shipping useful apps in the hours after the day job.
 
 ## What we've made
 
-| | |
-| --- | --- |
-| **[Savvo](https://savvo.oxvishall.xyz)** | An ad-free UPI expense tracker for Android. It logs payments from your bank SMS, and your messages and payments stay on your phone. Coming soon to Google Play. [Code](https://github.com/oxvishall/savvo.app) |
-| **[can-it-go](https://www.npmjs.com/package/can-it-go)** | Shows what's filling your Mac, what's safe to delete, and why. Run `npx can-it-go`. [Code](https://github.com/oxvishall/can-it-go) |
+**[Savvo](https://savvo.oxvishall.xyz)** · [code](https://github.com/oxvishall/savvo.app)<br>
+An ad-free UPI expense tracker for Android. It logs payments from your bank SMS, and your messages and payments stay on your phone. Coming soon to Google Play.
+
+**[can-it-go](https://www.npmjs.com/package/can-it-go)** · [code](https://github.com/oxvishall/can-it-go)<br>
+Shows what's filling your Mac, what's safe to delete, and why. Run `npx can-it-go` to try it.
 
 Both are free and open source. Found a bug or have an idea? Open an issue on the project's repo.
 
