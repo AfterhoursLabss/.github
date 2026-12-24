@@ -7,7 +7,7 @@ An indie studio shipping useful apps in the hours after the day job.
 
 ## What we've made
 
-**[Savvo](https://savvo.oxvishall.xyz)** · [code](https://github.com/oxvishall/savvo.app)<br>
+**[Savvo](https://savvo.oxvishall.xyz)** · [code](https://github.com/AfterhoursLabss/savvo.app)<br>
 An ad-free UPI expense tracker for Android. It logs payments from your bank SMS, and your messages and payments stay on your phone. Coming soon to Google Play.
 
 **[can-it-go](https://www.npmjs.com/package/can-it-go)** · [code](https://github.com/oxvishall/can-it-go)<br>
