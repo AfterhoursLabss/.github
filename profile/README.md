@@ -10,7 +10,7 @@ An indie studio shipping useful apps in the hours after the day job.
 **[Savvo](https://savvo.afterhourslabs.space)** · [code](https://github.com/AfterhoursLabss/savvo.app)<br>
 An ad-free UPI expense tracker for Android. It logs payments from your bank SMS, and your messages and payments stay on your phone. Coming soon to Google Play.
 
-**[Revivaa](https://revivaa.itsmani.xyz)**<br>
+**[Revivaa](https://revivaa.afterhourslabs.space)**<br>
 A social network for side quests: the things you keep meaning to do. Get a small quest every day, go and do it, and share the proof with friends.
 
 **[Kinplay](https://kinplay.afterhourslabs.space)** · [code](https://github.com/AfterhoursLabss/kinplay.web)<br>
